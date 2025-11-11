@@ -1,0 +1,134 @@
+.attendance-table-container {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.loading-text {
+  text-align: center;
+  padding: 2rem;
+  color: #666;
+  font-style: italic;
+}
+
+.attendance-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.attendance-table th {
+  background-color: #6a1b9a;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.attendance-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  font-size: 0.9rem;
+}
+
+.attendance-table tr:hover {
+  background-color: #f9f9f9;
+}
+
+.student-photo {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.attendance-status {
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.attendance-status.present {
+  color: #4caf50;
+}
+
+.attendance-status.absent {
+  color: #f44336;
+}
+
+.attendance-status.late {
+  color: #ff9800;
+}
+
+.attendance-mark {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.mark-btn {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.mark-present {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.mark-present:hover {
+  background-color: #c8e6c9;
+}
+
+.mark-absent {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.mark-absent:hover {
+  background-color: #ffcdd2;
+}
+
+.no-students-found {
+  text-align: center;
+  padding: 3rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+
+
+@media (max-width: 768px) {
+  .attendance-table {
+    display: block;
+    overflow-x: auto;
+  }
+  
+  .attendance-table th,
+  .attendance-table td {
+    padding: 0.7rem 0.5rem;
+    font-size: 0.8rem;
+  }
+  
+  .student-photo {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .mark-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.75rem;
+  }
+  
+  .attendance-mark {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+}
